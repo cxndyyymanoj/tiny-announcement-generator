@@ -1,9 +1,5 @@
 # Task 2: N-Gram Text Generator and Evaluation
 
-> **For your certificate you only need the steps in START-HERE.md.** This file describes the full version. It is optional.
-
-**Level:** Foundation · **Time:** about 13 hours · **Field:** Generative AI · **Hand in:** one public GitHub repository link
-
 > Data notice: all data is synthetic and created for Torodo. Jalrekha River Ferries, its ghats, vessels and announcements are fictional.
 
 ## The situation
